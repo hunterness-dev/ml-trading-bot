@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.log
+*.csv
+*.pkl
+*.png
+.env
